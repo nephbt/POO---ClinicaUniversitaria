@@ -16,11 +16,10 @@ public class ListaAtendidos {
         for (Paciente p : listaPaciente) {
             if (p.getNome().equalsIgnoreCase(nome)){
                 return p;
-            } else {
-                System.out.println("Paciente não foi atendido!.");
-
             }
         }
+
+        System.out.println("Paciente não foi atendido!.");
         return null;
     }
 

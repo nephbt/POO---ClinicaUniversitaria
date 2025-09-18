@@ -45,7 +45,7 @@ public class Main {
                 case (5):
                     System.out.println("Insira o nome para pesquisar: ");
                     String pesquisarNome = sc.next();
-                    listaAtendidos.Pesquisar(pesquisarNome);
+                    System.out.println(listaAtendidos.Pesquisar(pesquisarNome));
                     break;
                 case(0):
                     System.out.println("Saindo... ");
