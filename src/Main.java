@@ -23,10 +23,10 @@ public class Main {
                     System.out.println("Adicionando paciente a fila. Informe o que se pede.");
                     System.out.println("Nome: ");
                     String nome = sc.next();
-                    System.out.println("Número: ");
-                    int numero = sc.nextInt();
+                    System.out.println("Idade: ");
+                    int idade = sc.nextInt();
 
-                    Paciente paciente = new Paciente(nome, numero);
+                    Paciente paciente = new Paciente(nome, idade);
                     filaPacientes.adicionar(paciente);
                     System.out.println("Paciente adicionado a fila: " +paciente);
                     break;
@@ -49,6 +49,7 @@ public class Main {
                     break;
                 case(0):
                     System.out.println("Saindo... ");
+                    listaAtendidos.gerarRelatorio();
                     rodando = false;
                     break;
                 default:

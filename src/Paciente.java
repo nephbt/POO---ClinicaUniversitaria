@@ -1,25 +1,25 @@
 public class Paciente {
     private String nome;
-    private int numero;
+    private int idade;
 
-    public Paciente(String nome, int numero) {
+    public Paciente(String nome, int idade) {
         this.nome = nome;
-        this.numero = numero;
+        this.idade = idade;
     }
 
     public String getNome() {
         return nome;
     }
 
-    public int getNumero() {
-        return numero;
+    public int getIdade() {
+        return idade;
     }
 
     @Override
     public String toString() {
         return "Paciente{" +
                 "nome='" + nome + '\'' +
-                ", numero=" + numero +
+                ", idade=" + idade +
                 '}';
     }
 }
