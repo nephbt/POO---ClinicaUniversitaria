@@ -1,4 +1,4 @@
-public class FilaCircularPacientes {
+public class FilaCircularPacientes implements IFila {
     private Paciente[] elementos;
     private int inicio;
     private int fim;

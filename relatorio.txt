@@ -1,4 +1,4 @@
-RELATORIO DE PACIENTES ATENDIDOS
-Quantidade de pacientes atendidos: 1
-Média da idade dos pacientes atendidos: 564.0
-Paciente mais velho: Paciente{nome='sdfasdf', idade=564}
+=== RELATORIO DE PACIENTES ATENDIDOS ===
+Quantidade de pacientes atendidos: 2
+Média da idade dos pacientes atendidos: 41.5
+Paciente mais velho: Paciente{nome='Fabio', idade=62, urgente=false}

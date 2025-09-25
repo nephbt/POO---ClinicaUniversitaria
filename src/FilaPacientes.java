@@ -1,6 +1,6 @@
 
 // Implementação de uma Fila (FIFO - First In, First Out)
-public class FilaPacientes  {
+public class FilaPacientes implements IFila {
     private Paciente[] elementos; // Array para armazenar os Pacientes
     private int inicio; // Índice do primeiro elemento
     private int fim; // Índice da última posição válida
