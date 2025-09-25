@@ -4,8 +4,8 @@ Neste código aplicamos 3 tipos de filas:
 * Quando um paciente é removido, todos os elementos seguintes são deslocados em direção o início;
 * É fácil de aplicar, mas desperdiça processamento.
 
-1.1. Fila Prioritária
-* Fila do tipo sequencial, essa recebe os pacientes acima de 60 anos e/ou pacientes com casos urgentes.
+  1.1. Fila Prioritária
+  * Fila do tipo sequencial, essa recebe os pacientes acima de 60 anos e/ou pacientes com casos urgentes.
 
 2. Fila circular
 * Também usa um array fixo;
